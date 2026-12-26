@@ -250,6 +250,7 @@ export function RoutineCardTool({ strings }: { strings: Strings }) {
             <textarea
               id="steps"
               name="steps"
+              className="tool-input"
               data-tool-input="steps"
               rows={5}
               spellCheck={false}
@@ -271,6 +272,7 @@ export function RoutineCardTool({ strings }: { strings: Strings }) {
               <select
                 id="paper"
                 name="paper"
+                className="tool-input"
                 data-tool-input="paper"
                 value={paper}
                 onChange={(e) => {
@@ -288,6 +290,7 @@ export function RoutineCardTool({ strings }: { strings: Strings }) {
               <input
                 id="card-size-mm"
                 name="card-size-mm"
+                className="tool-input"
                 data-tool-input="card-size-mm"
                 type="number"
                 inputMode="numeric"
@@ -314,6 +317,7 @@ export function RoutineCardTool({ strings }: { strings: Strings }) {
               <select
                 id="ink-saver"
                 name="ink-saver"
+                className="tool-input"
                 data-tool-input="ink-saver"
                 value={ink}
                 onChange={(e) => {

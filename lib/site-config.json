@@ -1273,6 +1273,7 @@
     }
   ],
   "footerNote": "Routine Card Studio is an independent site run by its owner and is not affiliated with any other schedule maker or brand. Routines you build stay in this browser; theme packs are one-time purchases, not subscriptions.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1281,7 +1282,6 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-HXYBLT6LDE"
   },
