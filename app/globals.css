@@ -1298,7 +1298,7 @@ input.tool-input:focus-visible {
   margin-top: var(--section-gap);
   background: var(--surface-alt);
   border-radius: var(--radius);
-  padding: 32px;
+  padding: var(--section-gap) 32px 32px;
   display: grid;
   gap: 12px;
   justify-items: start;
