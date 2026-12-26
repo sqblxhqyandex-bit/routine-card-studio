@@ -112,7 +112,7 @@ export function SheetPreview({
                 {onSave ? (
                   <button
                     type="button"
-                    className="small-btn rc-save-btn"
+                    className={`small-btn rc-save-btn${i === 0 ? " rc-save-btn-primary" : ""}`}
                     data-save-card
                     aria-label={`${strings.toolCardAriaSave}: ${cardLabel(st)}`}
                     aria-disabled={saveDisabled ? "true" : undefined}

@@ -20,10 +20,14 @@ export function ContactForm({ labels }: { labels: Labels }) {
     if (Object.keys(next).length) return;
     setStatus("sending");
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("/api/_site/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: email.trim(), message: message.trim() }),
+        body: JSON.stringify({
+          email: email.trim(),
+          message: message.trim(),
+          path: window.location.pathname,
+        }),
       });
       const data = await res.json().catch(() => ({ ok: false }));
       if (res.ok && data && data.ok) {

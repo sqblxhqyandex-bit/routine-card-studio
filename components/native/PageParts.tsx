@@ -155,7 +155,7 @@ export function PageHero({
     <header className="page-hero">
       <div className="wrap page-hero-inner">
         <h1>{h1}</h1>
-        {heroText ? <p className="lede">{heroText}</p> : null}
+        {heroText ? <p className="lede">{inline(heroText)}</p> : null}
         {children}
       </div>
     </header>

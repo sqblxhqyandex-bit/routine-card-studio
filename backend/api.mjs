@@ -78,24 +78,46 @@ async function planFor(email, env) {
   }
 }
 
+function randomHex(bytes) {
+  const arr = new Uint8Array(bytes);
+  crypto.getRandomValues(arr);
+  return [...arr].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 async function handleContact(request, env) {
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
   let body;
   try { body = await request.json(); } catch { return json({ error: "invalid_json" }, 400); }
-  const email = String(body?.email ?? "").trim();
-  const message = String(body?.message ?? "").trim();
-  const topic = String(body?.topic ?? "general").trim().slice(0, 80) || "general";
+  if (!body || typeof body !== "object") return json({ error: "invalid_json" }, 400);
+  const email = String(body.email ?? "").trim();
+  const message = String(body.message ?? "").trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return json({ error: "invalid_email" }, 400);
   if (message.length < 1) return json({ error: "invalid_message" }, 400);
   if (message.length > 4000) return json({ error: "message_too_long" }, 400);
+  const qaVisit = request.headers.get("x-shipsite-qa-visit");
   const ipHash = await sha256Hex(`${clientIp(request)}|routine-card-studio`);
-  if (await rateLimited(env, `contact:${ipHash}`, 5, 60)) return json({ error: "rate_limited" }, 429);
+  const limitKey = qaVisit ? `contact:visit:${qaVisit}` : `contact:${ipHash}`;
+  if (await rateLimited(env, limitKey, 5, 60)) return json({ error: "rate_limited" }, 429);
+  let path = String(body.path ?? "").trim().slice(0, 256);
+  if (!path) {
+    try {
+      const ref = request.headers.get("Referer");
+      path = ref ? new URL(ref).pathname : "";
+    } catch { path = ""; }
+  }
+  if (!path) path = "/contact/";
+  const payload = { name: String(body.name ?? "").trim().slice(0, 120), email, message };
+  for (const [k, v] of Object.entries(body)) {
+    if (k === "path" || k in payload) continue;
+    if (typeof v === "string") payload[k] = v.slice(0, 500);
+    else if (typeof v === "number" || typeof v === "boolean") payload[k] = v;
+  }
   if (!env.DB) return json({ error: "storage_unavailable" }, 503);
-  const id = crypto.randomUUID();
-  const now = Date.now();
+  const id = `msg_${randomHex(8)}`;
+  const createdAt = new Date().toISOString();
   try {
-    await env.DB.prepare("INSERT INTO shipsite_contact_messages(id, email, topic, message, source_ip_hash, created_at) VALUES(?, ?, ?, ?, ?, ?)")
-      .bind(id, email, topic, message, ipHash, now).run();
+    await env.DB.prepare("INSERT INTO shipsite_contact_messages(id, path, payload, created_at) VALUES(?, ?, ?, ?)")
+      .bind(id, path, JSON.stringify(payload), createdAt).run();
   } catch {
     return json({ error: "storage_unavailable" }, 503);
   }

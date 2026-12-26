@@ -704,9 +704,9 @@ input.tool-input:focus-visible {
   font-size: 0.82rem;
   line-height: 1.55;
   color: var(--text-muted);
-  background: var(--background);
-  border-radius: var(--radius-sm);
-  padding: 10px 14px;
+  background: transparent;
+  border-top: 1px solid var(--line);
+  padding: 10px 0 0;
   margin: 0;
   white-space: pre-wrap;
   word-break: break-word;
@@ -965,7 +965,7 @@ input.tool-input:focus-visible {
   color: var(--text-muted);
   font-size: 0.88rem;
   margin: 10px 0 0;
-  text-align: center;
+  text-align: start;
 }
 
 .pricing-lead {
@@ -2116,11 +2116,19 @@ input.tool-input:focus-visible {
   min-height: 36px;
   padding: 0 10px;
   font-size: 0.8rem;
-  background: var(--sheet-ink);
-  color: #fff;
+  background: transparent;
+  color: var(--sheet-ink);
   border-color: var(--sheet-ink);
 }
 .rc-save-btn:hover {
+  background: #eaf2f0;
+  border-color: #234f49;
+}
+.rc-save-btn.rc-save-btn-primary {
+  background: var(--sheet-ink);
+  color: #fff;
+}
+.rc-save-btn.rc-save-btn-primary:hover {
   background: #234f49;
   border-color: #234f49;
 }

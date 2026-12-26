@@ -18,11 +18,11 @@
       "items": [
         {
           "title": "Theme Pack — $9.99 once",
-          "body": "For one household printing a single theme. Includes 40 themed pictograms, 2 ready-made routines and 15 saved routines. Your cut-apart cards and first-then board print from the same library."
+          "body": "For one household printing a single theme. Your cut-apart cards and first-then board print from the same library."
         },
         {
           "title": "Theme Library — $24.99 once",
-          "body": "For a household running several routines at once. Includes 120 themed pictograms, 6 ready-made routines and 40 saved routines. Covers themed strips for a morning routine and a bedtime routine."
+          "body": "For a household running several routines at once. Covers themed strips for a morning routine and a bedtime routine."
         }
       ]
     },
@@ -87,7 +87,7 @@
     },
     {
       "question": "Is the free maker still free after I buy?",
-      "answer": "Yes. The free visual schedule maker on the home page keeps working without a purchase; the packs only add themed pictograms, ready-made routines and saved routine slots. Your saved routines also live only in this browser."
+      "answer": "Yes. The free visual schedule maker on the home page keeps working without a purchase. Your saved routines also live only in this browser."
     }
   ],
   "schema": {

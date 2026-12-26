@@ -4,7 +4,7 @@ import Link from "next/link";
 import { siteConfig as config } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import { PageHero, ProseBody, sectionsOf, type AnySection } from "./PageParts";
+import { PageHero, ProseBody, inline, sectionsOf, type AnySection } from "./PageParts";
 
 type Props = { content: any; config?: any };
 
@@ -26,7 +26,7 @@ export function TermsPage({ content }: Props) {
                   <ul className="clause-points">
                     {s.items.map((item: any, j: number) => (
                       <li key={j}>
-                        <strong>{item.title}</strong> {item.body}
+                        <strong>{item.title}</strong> {inline(item.body)}
                       </li>
                     ))}
                   </ul>

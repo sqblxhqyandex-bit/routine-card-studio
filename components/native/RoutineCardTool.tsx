@@ -359,7 +359,7 @@ export function RoutineCardTool({ strings }: { strings: Strings }) {
           <div className="tool-actions">
             <button
               type="button"
-              className="print-btn"
+              className="btn btn-primary print-btn"
               data-print
               data-jtbd-action
               aria-disabled={missingSteps ? "true" : undefined}
