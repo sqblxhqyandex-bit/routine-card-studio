@@ -25,7 +25,6 @@ export function HomePage({ content, config }: { content: unknown; config: { lang
   const c = (content ?? {}) as Content;
   const strings = uiStringsFor(config?.language || "en") as unknown as Record<string, string>;
   const sections = c.sections ?? [];
-  const cta = c.ctas && c.ctas[0];
 
   return (
     <div className="rc-page">
@@ -96,14 +95,6 @@ export function HomePage({ content, config }: { content: unknown; config: { lang
           </section>
         ) : null}
 
-        {cta ? (
-          <section className="section wrap rc-closing">
-            <h2>{strings.toolPrint}</h2>
-            <Link className="btn btn-primary" href="#working-tool">
-              {cta.label}
-            </Link>
-          </section>
-        ) : null}
       </main>
       <SiteFooter />
     </div>

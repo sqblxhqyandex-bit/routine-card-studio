@@ -86,7 +86,7 @@ export function SampleSheet({ strings }: { strings: Strings }) {
         <div className="rc-sample-block">
           <h3 className="rc-sample-label">{strings.sampleOutputLabel}</h3>
           <div className="sheet-paper rc-sample-paper">
-            <SheetPreview steps={sheet.steps} mm={SAMPLE_ROUTINE.mm} strings={strings} />
+            <SheetPreview steps={sheet.steps} mm={SAMPLE_ROUTINE.mm} strings={strings} compact />
           </div>
           <pre className="tool-output rc-sample-out">{readout.text}</pre>
         </div>

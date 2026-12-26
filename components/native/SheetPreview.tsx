@@ -75,6 +75,7 @@ export function SheetPreview({
   onSave,
   saveDisabled,
   ruler = true,
+  compact = false,
 }: {
   steps: CardStep[];
   mm: number;
@@ -82,6 +83,7 @@ export function SheetPreview({
   onSave?: (step: CardStep) => void;
   saveDisabled?: boolean;
   ruler?: boolean;
+  compact?: boolean;
 }) {
   const cardHeight = Math.round(mm * 1.18);
   return (
@@ -98,6 +100,7 @@ export function SheetPreview({
             ))}
           </div>
 
+          {compact ? null : (
           <div className="rc-cards" role="group" aria-label={strings.toolCardsLabel}>
             {steps.map((st, i) => (
               <div
@@ -126,8 +129,9 @@ export function SheetPreview({
               </div>
             ))}
           </div>
+          )}
 
-          {steps.length >= 2 ? (
+          {compact ? null : steps.length >= 2 ? (
             <div className="rc-board" role="group" aria-label={strings.toolBoardLabel}>
               <div className="rc-frame">
                 <span className="rc-frame-tag">{strings.toolDerivedFirst}</span>
