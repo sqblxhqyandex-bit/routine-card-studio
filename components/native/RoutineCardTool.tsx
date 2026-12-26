@@ -336,7 +336,7 @@ export function RoutineCardTool({ strings }: { strings: Strings }) {
                   key={id}
                   className="icon-tile"
                   onClick={() => addPictogram(id)}
-                  aria-label={id.replace(/-/g, " ")}
+                  aria-label={`${strings.toolPictogramsLabel}: ${id.replace(/-/g, " ")}`}
                 >
                   <svg
                     viewBox="0 0 24 24"

@@ -1268,7 +1268,8 @@ input.tool-input:focus-visible {
 
 /* Sections */
 .page-section {
-  margin-top: var(--section-gap);
+  padding-top: var(--section-gap);
+  margin-top: 0;
   scroll-margin-top: 88px;
 }
 .page-section h2 {
@@ -1370,19 +1371,16 @@ input.tool-input:focus-visible {
 
 /* ── Pricing ─────────────────────────────────────────────────────────── */
 .pricing-body {
-  margin-top: var(--section-gap);
+  margin-top: 0;
   display: grid;
-  gap: var(--section-gap);
+  gap: 0;
 }
 .pricing-stack {
   display: grid;
-  gap: var(--section-gap);
+  gap: 0;
 }
 .pricing-stack > .page-section:first-child {
   margin-top: 0;
-}
-.plan-section {
-  margin-top: 40px;
 }
 .plan-section > p {
   max-width: 68ch;
@@ -1766,9 +1764,6 @@ input.tool-input:focus-visible {
 /* ══════════════════════════════════════════════════════════════════════════
    Home — headline, sections below the tool, sample sheet
    ══════════════════════════════════════════════════════════════════════════ */
-.rc-hero {
-  padding-top: 28px;
-}
 .rc-h1 {
   margin: 0 0 20px;
   font-family: var(--heading);
@@ -1835,7 +1830,7 @@ input.tool-input:focus-visible {
   justify-items: start;
   background: var(--surface-alt);
   border-radius: var(--radius);
-  padding: 32px;
+  padding: var(--section-gap);
 }
 .rc-closing h2 {
   margin: 0;
