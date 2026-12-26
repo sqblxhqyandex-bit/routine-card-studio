@@ -1,7 +1,7 @@
 // Contact: the form where the eye lands, then what to write about, what the
 // site cannot help with, and what a reply looks like.
 import Link from "next/link";
-import config from "@/lib/site-config.json";
+import { siteConfig as config } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { ContactForm } from "./ContactForm";
@@ -15,7 +15,7 @@ export function ContactPage({ content }: Props) {
   const [first, ...others] = sections;
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main" className="page-main">
         <PageHero h1={content.h1} heroText={content.heroText} />
         <div className="wrap contact-grid">

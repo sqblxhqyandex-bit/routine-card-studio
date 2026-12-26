@@ -4,6 +4,7 @@ import { RoutineCardTool } from "./RoutineCardTool";
 import { SampleSheet } from "./SampleSheet";
 import { RichText } from "./RichText";
 import { uiStringsFor } from "@/lib/ui-strings";
+import { siteConfig } from "@/lib/site-config";
 
 type Item = { title?: string; body?: string };
 type SectionData = {
@@ -28,7 +29,7 @@ export function HomePage({ content, config }: { content: unknown; config: { lang
 
   return (
     <div className="rc-page">
-      <SiteHeader />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         {sections.map((s) => {
           const isTool = s.id === "working-tool";

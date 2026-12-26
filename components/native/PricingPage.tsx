@@ -2,7 +2,7 @@
 // maker, one comparison table, questions. Sales are paused in this free-first
 // launch, so the cards carry the prices and one path into the free maker.
 import Link from "next/link";
-import config from "@/lib/site-config.json";
+import { siteConfig as config } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { FaqList, PageHero, ProseBody, SectionBlocks, sectionsOf, type AnySection } from "./PageParts";
@@ -87,7 +87,7 @@ export function PricingPage({ content }: Props) {
   const t = uiStringsFor(config.language || "en");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main" className="page-main">
         <PageHero h1={content.h1} heroText={content.heroText} />
         {planSection ? (

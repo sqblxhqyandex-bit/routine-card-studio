@@ -7,10 +7,7 @@
     {
       "label": "Get the Theme Library",
       "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "theme_library",
-      "provider": "stripe"
+      "primary": true
     }
   ],
   "sections": [

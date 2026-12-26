@@ -4,20 +4,24 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import config from "@/lib/site-config.json";
-import { AccountArea } from "@/components/AccountArea";
+import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 const brand = config.brandName;
 const t = uiStringsFor(config.language || "en");
+
+export type SiteHeaderProps = { config: SiteConfig; currentPath?: string };
 
 function norm(href: string): string {
   if (href === "/") return "/";
   return href.endsWith("/") ? href : `${href}/`;
 }
 
-export function SiteHeader() {
-  const pathname = usePathname() || "/";
+export function SiteHeader({ config, currentPath }: SiteHeaderProps) {
+  const routePath = usePathname() || "/";
+  const pathname = currentPath ?? routePath;
   const [open, setOpen] = useState(false);
+  const t = uiStringsFor(config.language || "en");
   const nav = config.nav ?? [];
   const here = norm(pathname);
 
@@ -28,8 +32,8 @@ export function SiteHeader() {
       </a>
       <div className="site-header-inner wrap">
         <Link href="/" className="brand" aria-label={t.brandHome}>
-          <img className="brand-mark" src={config.brandLogo || "/brand/logo.svg"} alt="" width={36} height={36} />
-          <span className="brand-name">{brand}</span>
+          <img className="brand-logo" src={config.brandLogo || "/brand/logo.svg"} alt="" width={36} height={36} />
+          <span className="brand-name">{config.brandName}</span>
         </Link>
 
         <nav className="site-nav" aria-label={t.mainNavLabel}>
@@ -46,7 +50,6 @@ export function SiteHeader() {
         </nav>
 
         <div className="header-end">
-          <AccountArea />
           <button
             type="button"
             className="menu-toggle"
@@ -77,7 +80,6 @@ export function SiteHeader() {
               Contact
             </Link>
           </nav>
-          <AccountArea layout="list" />
         </div>
       ) : null}
     </header>

@@ -150,7 +150,8 @@ p {
   min-height: 44px;
 }
 
-.brand-mark {
+.brand-mark,
+.brand-logo {
   width: 36px;
   height: 36px;
   flex: none;
@@ -1198,7 +1199,8 @@ input.tool-input:focus-visible {
   .field-row {
     grid-template-columns: 1fr;
   }
-  .brand-mark {
+  .brand-mark,
+  .brand-logo {
     width: 32px;
     height: 32px;
   }

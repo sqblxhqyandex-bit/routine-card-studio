@@ -1,7 +1,7 @@
 // Terms: a clause sheet — numbered clauses in a centred reading column, so
 // the page reads like the contract it is.
 import Link from "next/link";
-import config from "@/lib/site-config.json";
+import { siteConfig as config } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageHero, ProseBody, sectionsOf, type AnySection } from "./PageParts";
@@ -13,7 +13,7 @@ export function TermsPage({ content }: Props) {
   const t = uiStringsFor(config.language || "en");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main" className="page-main">
         <PageHero h1={content.h1} heroText={content.heroText} />
         <div className="wrap terms-wrap">

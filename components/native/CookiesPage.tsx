@@ -1,7 +1,7 @@
 // Cookies & storage: what this site keeps in a browser, shown as the keys
 // themselves — a storage ledger, because that is what the page is about.
 import Link from "next/link";
-import config from "@/lib/site-config.json";
+import { siteConfig as config } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageHero, ProseBody, SectionBlocks, sectionsOf, type AnySection } from "./PageParts";
@@ -22,7 +22,7 @@ export function CookiesPage({ content }: Props) {
   const hasTable = sections.some((s) => s.table);
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main" className="page-main">
         <PageHero h1={content.h1} heroText={content.heroText} />
         <div className="wrap cookies-wrap">

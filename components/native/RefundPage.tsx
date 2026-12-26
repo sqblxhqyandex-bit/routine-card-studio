@@ -1,7 +1,7 @@
 // Refund: when a pack can come back, how to ask, and what changes after —
 // laid out as the three moments of a request.
 import Link from "next/link";
-import config from "@/lib/site-config.json";
+import { siteConfig as config } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageHero, ProseBody, inline, sectionsOf, type AnySection } from "./PageParts";
@@ -13,7 +13,7 @@ export function RefundPage({ content }: Props) {
   const t = uiStringsFor(config.language || "en");
   return (
     <>
-      <SiteHeader />
+      <SiteHeader config={config} />
       <main id="main" className="page-main">
         <PageHero h1={content.h1} heroText={content.heroText} />
         <div className="wrap refund-wrap">
