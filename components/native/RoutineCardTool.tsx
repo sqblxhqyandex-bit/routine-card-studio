@@ -16,6 +16,7 @@ import {
   type CardStep,
   type Paper,
 } from "@/lib/routine-sheet";
+import { BILINGUAL_MORNING_PRESET } from "@/lib/routine-preset";
 
 type Strings = Record<string, string>;
 
@@ -28,12 +29,7 @@ type SavedCard = {
   paper: Paper;
 };
 
-const DEFAULT_STEPS = [
-  "brush | Brush teeth | Cepillarse los dientes",
-  "wash-hands | Wash hands | Lavarse las manos",
-  "dress | Get dressed | Vestirse",
-  "breakfast | Breakfast | Desayuno",
-].join("\n");
+const DEFAULT_STEPS = BILINGUAL_MORNING_PRESET.steps;
 
 const LS = {
   steps: "rc.steps.v1",

@@ -74,6 +74,11 @@ function PlanSection({ section }: { section: AnySection }) {
           <Link href="/#working-tool">{t.openTool}</Link>
         </p>
       ) : null}
+      {isPlans ? (
+        <p className="plan-note">
+          <Link href="/bilingual-routine-example/">{t.bilingualPrintable ?? "Bilingual visual schedule printable"}</Link>
+        </p>
+      ) : null}
     </section>
   );
 }

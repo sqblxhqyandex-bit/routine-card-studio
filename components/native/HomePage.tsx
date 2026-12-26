@@ -66,7 +66,16 @@ export function HomePage({ content, config }: { content: unknown; config: { lang
                   ))}
                 </ul>
               ) : null}
-              {s.id === "sample-output" ? <SampleSheet strings={strings} /> : null}
+              {s.id === "sample-output" ? (
+                <>
+                  <SampleSheet strings={strings} />
+                  <p className="rc-body">
+                    <Link href="/bilingual-routine-example/">
+                      <RichText text={strings.bilingualPrintable ?? "Bilingual visual schedule printable"} />
+                    </Link>
+                  </p>
+                </>
+              ) : null}
             </section>
           );
         })}

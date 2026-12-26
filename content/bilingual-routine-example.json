@@ -1,0 +1,53 @@
+{
+  "title": "Bilingual Visual Schedule Printable | Routine Card Studio",
+  "description": "Print an English and Spanish visual schedule from an editable preset: wall strip, cut-apart cards and a first-then board on US Letter or A4.",
+  "h1": "Print a bilingual visual schedule, ready to put on the wall",
+  "heroText": "The builder below is already set to a bilingual morning routine — English above, Spanish below every picture. Edit a line, swap a step, and print the wall strip, the cut-apart cards and the first-then board. Free, no sign-up, in this browser.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "preset",
+      "title": "The builder opens on a bilingual morning routine",
+      "body": "The tool on this page is not blank: it starts with a morning routine already arranged, with an English line above a Spanish line under each picture, so the strip, the cut-apart cards and the first-then board are there the moment the page loads. You change only what your family words differently. The maker is free and needs no sign-up. Paid theme packs add extra themed pictograms and ready-made routines; nothing on this page needs them."
+    },
+    {
+      "id": "what-prints",
+      "title": "What the preset prints",
+      "body": "The same 48 original pictograms go onto the sheet in three forms: one wall strip in running order, matching cut-apart cards with one picture per card, and the first-then board. Both caption lines print under every picture."
+    },
+    {
+      "id": "edit-captions",
+      "title": "Retype either caption line",
+      "body": "Both lines are editable text on every step. A family can change the Spanish wording, swap a step for another pictogram, or reorder the routine, and the sheet re-renders as the routine changes, so the strip, cards and board stay in step with each other. The routine is kept in this browser only; clearing this browser's site data removes it and there is no account to recover it from."
+    },
+    {
+      "id": "size-check",
+      "title": "Print at 100% and check the ruler mark",
+      "body": "Card sizes are stated in millimetres on US Letter and A4. In the print dialog pick 100% or Actual size rather than fit-to-page, then measure the ruler mark on the sheet. If the mark comes out short, the printer scaled the sheet and the cards are no longer the size the page says."
+    },
+    {
+      "id": "routine-steps",
+      "title": "The preset's morning routine, step by step",
+      "body": "The preset's steps render through the live builder above, in running order, each with its real picture and both caption lines exactly as they print. Nothing here is retyped: the render is the preset's own output, so you can hold it against the strip and cards you print."
+    },
+    {
+      "id": "back-to-schedule",
+      "title": "Print your bilingual schedule",
+      "body": "Start from the morning preset above or change it to your own routine — the strip, the cards and the board print the same way either way. [Print your bilingual schedule](#builder) straight from the builder."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do English and Spanish print on the same line?",
+      "answer": "No. Both captions print, each on its own line under the picture, English above Spanish as set in the builder."
+    },
+    {
+      "question": "Does the builder translate my captions into Spanish?",
+      "answer": "No. Both caption lines are typed by you. The preset comes with Spanish wording already filled in, and the builder prints what you type rather than translating it."
+    },
+    {
+      "question": "What happens when a caption is too long for its space?",
+      "answer": "That behavior is not yet confirmed: the builder is still being tested with captions longer than their space, so we cannot say yet whether a long line wraps or is clipped. Keep each caption short, and look at the re-rendered sheet before you print."
+    }
+  ]
+}

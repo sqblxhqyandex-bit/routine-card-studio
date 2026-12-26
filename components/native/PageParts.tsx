@@ -33,6 +33,10 @@ export function inline(text: string): ReactNode[] {
         <Link key={`l${k++}`} href={href}>
           {m[1]}
         </Link>
+      ) : href.startsWith("#") ? (
+        <a key={`l${k++}`} href={href}>
+          {m[1]}
+        </a>
       ) : (
         <a key={`l${k++}`} href={href} rel="noopener noreferrer" target="_blank">
           {m[1]}

@@ -94,6 +94,9 @@ const primary = {
   pricingCtaTitle: "Build a routine with the free maker",
   pricingCtaBody: "Order the steps, caption each card in two languages and print at the true card size.",
   faqHeading: "Questions about the packs",
+  faqHeadingBilingual: "Questions about the bilingual schedule",
+  bilingualPrintable: "Bilingual visual schedule printable",
+  relatedLabel: "Related pages",
   pricingSalesPaused: "Checkout is not connected yet. The free schedule maker works now.",
   // misc
   backToTool: "Back to the schedule maker",

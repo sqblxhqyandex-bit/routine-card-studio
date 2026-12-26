@@ -208,12 +208,27 @@
       "copyContractRef": "copy:dfefdbdbb382e3a280725ce48bd63b122024216ab1a4ba6f9a71fca14a0cdf00",
       "verdict": "not_applicable",
       "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/bilingual-routine-example/",
+      "contentKey": "bilingual-routine-example",
+      "role": "landing_variant",
+      "title": "Bilingual Visual Schedule Printable | Routine Card Studio",
+      "description": "Print an English and Spanish visual schedule from an editable preset: wall strip, cut-apart cards and a first-then board on US Letter or A4.",
+      "index": true,
+      "navLabel": "Bilingual printable",
+      "lastModified": "2026-12-26",
+      "canonical": "/bilingual-routine-example/"
     }
   ],
   "nav": [
     {
       "label": "Schedule Maker",
       "href": "/"
+    },
+    {
+      "label": "Bilingual printable",
+      "href": "/bilingual-routine-example/"
     },
     {
       "label": "Pricing",
@@ -1239,6 +1254,10 @@
         {
           "label": "Schedule Maker",
           "href": "/"
+        },
+        {
+          "label": "Bilingual printable",
+          "href": "/bilingual-routine-example/"
         },
         {
           "label": "Pricing",
