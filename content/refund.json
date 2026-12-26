@@ -1,0 +1,77 @@
+{
+  "title": "Refund Policy | Routine Card Studio",
+  "description": "Refund policy for Routine Card Studio's one-time routine packs: what is refundable, how to request a refund, and what happens to the themed pictograms afterwards.",
+  "h1": "Refund policy for Routine Card Studio packs",
+  "heroText": "Theme Pack and Theme Library are one-time purchases. This page says when a pack can be refunded, how to ask, and what changes after the refund clears.",
+  "ctas": [
+    {
+      "label": "Read the pricing page",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-refundable",
+      "title": "What can be refunded",
+      "body": "A pack bought through checkout can be refunded when it has not yet been used.",
+      "items": [
+        {
+          "title": "Unused pack",
+          "body": "Ask for the refund and the full amount goes back to the card used, as long as the themed pictograms have not yet been used."
+        },
+        {
+          "title": "Pack already in use",
+          "body": "Requests are handled case by case, and the owner may decline when the pack has already been in use for a while."
+        },
+        {
+          "title": "Wrong or duplicate charge",
+          "body": "If you were charged twice or for the wrong pack, say so and the extra charge is refunded in full whenever it is reported."
+        }
+      ]
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to ask for a refund",
+      "body": "Send the request through the message form on the [contact page](/contact/).",
+      "items": [
+        {
+          "title": "Include",
+          "body": "The email address you paid with, the date of the charge and which pack you bought. Do not send card numbers."
+        },
+        {
+          "title": "Reply",
+          "body": "The owner confirms the request by reply before it goes to the payment provider, then the provider returns the money to the original card."
+        }
+      ]
+    },
+    {
+      "id": "after-a-refund",
+      "title": "What changes after a refund",
+      "body": "A refund ends access to the pack that was bought.",
+      "items": [
+        {
+          "title": "The pack is removed",
+          "body": "Themed pictograms and ready-made routines from the refunded pack stop appearing in the maker on this browser once the refund clears."
+        },
+        {
+          "title": "The free maker stays",
+          "body": "The free routine card maker keeps working: routines you built with free pictograms are not deleted and can still be printed."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund policy for Routine Card Studio packs",
+    "url": "https://site.example/refund/",
+    "description": "Refund policy for Routine Card Studio's paid routine packs.",
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Routine Card Studio",
+      "url": "https://site.example/"
+    }
+  }
+}

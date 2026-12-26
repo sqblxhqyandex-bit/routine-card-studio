@@ -1,0 +1,16 @@
+{
+  "name": "Routine Card Studio",
+  "short_name": "Routine Card Studio",
+  "description": "Arrange morning or bedtime picture cards, add two captions per card, and print a routine strip with matching cut-apart cards on Letter or A4. Free, in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0c4038",
+  "theme_color": "#0c4038",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

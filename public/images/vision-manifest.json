@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T03:03:46.982Z",
+  "assets": {
+    "/images/printing-sheet.png": {
+      "path": "/images/printing-sheet.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A white home printer sits on a wooden stool beside a small table with a teal coffee cup and books. Printed photo sheets rest on the printer and emerge from its front tray.",
+      "subjectTags": [
+        "printer",
+        "photo-print",
+        "home-office",
+        "coffee-cup",
+        "wooden-furniture",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-26T03:03:46.982Z",
+      "sourceEtag": "8f4cdabfeccf89f4b4bbf5d075da090b"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-26T03:03:46.982Z"
+  }
+}

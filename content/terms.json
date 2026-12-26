@@ -1,0 +1,111 @@
+{
+  "title": "Terms of Use | Routine Card Studio",
+  "description": "The terms for using Routine Card Studio: what the free maker does, how your prints may be used, who runs the site, and what it does not promise.",
+  "h1": "Terms of use for Routine Card Studio",
+  "heroText": "These terms cover the [visual schedule maker](/), the routine packs sold on the [pricing page](/pricing/), and every page of Routine Card Studio. By using the site you accept them.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-service-is",
+      "title": "What this site provides",
+      "body": "Routine Card Studio is a free browser-based tool that turns typed steps, original pictograms and bilingual captions into printable sheets.",
+      "items": [
+        {
+          "title": "Free maker",
+          "body": "The maker builds a routine strip, cut-apart cards and a first-then board, scaled to a printed 50 mm ruler, on US Letter or A4 at actual size."
+        },
+        {
+          "title": "Paid packs",
+          "body": "Theme Pack and Theme Library are bought once under the terms shown on the [pricing page](/pricing/) and are not subscriptions."
+        },
+        {
+          "title": "No accounts",
+          "body": "There are no child accounts, no photos and no uploads. A routine is stored only in the browser where you built it."
+        }
+      ]
+    },
+    {
+      "id": "your-use-of-prints",
+      "title": "How you may use your prints",
+      "body": "You may print, copy and cut the sheets you make for personal, family and single-classroom use.",
+      "items": [
+        {
+          "title": "Allowed",
+          "body": "Print a strip for your child, make a bedtime routine for the fridge, or share a printed card with a family member."
+        },
+        {
+          "title": "Not allowed",
+          "body": "You may not resell the pictogram set, bundle the exported sheets into a product, or claim the images as your own artwork."
+        }
+      ]
+    },
+    {
+      "id": "independent-site",
+      "title": "An independent site",
+      "body": "Routine Card Studio is independent and is not affiliated with, sponsored by or endorsed by any brand whose name appears on this site.",
+      "items": [
+        {
+          "title": "Trademarks",
+          "body": "Any product, company or app name that appears is used only to describe it or compare it, and belongs to its owner."
+        },
+        {
+          "title": "Who runs it",
+          "body": "The site is run by its owner as an independent project. There is no company, team or credential behind it."
+        }
+      ]
+    },
+    {
+      "id": "limits-and-liability",
+      "title": "What the site does not promise",
+      "body": "The tool is provided as is, and no result is guaranteed.",
+      "items": [
+        {
+          "title": "No professional advice",
+          "body": "The site does not provide medical, behavioral, educational or legal advice, and nothing on it is a diagnosis or a treatment plan."
+        },
+        {
+          "title": "Printer differences",
+          "body": "Printers and paper vary. Always check the 50 mm test ruler on the sheet before you cut, and reprint at actual size if a row is short."
+        },
+        {
+          "title": "Liability",
+          "body": "To the extent the law allows, Routine Card Studio is not liable for losses that come from using the tool or the prints."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-law",
+      "title": "Changes and governing law",
+      "body": "These terms may change as the site changes, and the current version is the one shown here.",
+      "items": [
+        {
+          "title": "Updates",
+          "body": "Material changes are noted here as they are made. Continue using the site after a change means you accept the new terms."
+        },
+        {
+          "title": "Governing law",
+          "body": "These terms are governed by the laws of the owner's jurisdiction, without regard to conflict-of-law rules."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of use for Routine Card Studio",
+    "url": "https://site.example/terms/",
+    "description": "The terms for using Routine Card Studio.",
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Routine Card Studio",
+      "url": "https://site.example/"
+    }
+  }
+}

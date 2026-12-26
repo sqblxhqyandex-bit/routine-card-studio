@@ -1,0 +1,71 @@
+{
+  "title": "Contact Routine Card Studio — Visual Schedule Maker",
+  "description": "Reach the maker of Routine Card Studio: report a wrong print result, request a missing pictogram, ask about a pack, or ask for your data to be deleted.",
+  "h1": "Contact Routine Card Studio",
+  "heroText": "Write through the message form below and your note goes to the one person who runs Routine Card Studio. Include the details asked for so the reply can act on it.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What visitors write about",
+      "body": "The form reaches the owner of this site, who reads every message. These are the subjects people write in about.",
+      "items": [
+        {
+          "title": "A print result that looks wrong",
+          "body": "Say which sheet you printed, on US Letter or A4, and whether a row came out short of the ruler. Tell the owner what you expected instead."
+        },
+        {
+          "title": "A missing pictogram or feature",
+          "body": "Name the step you need, such as a picture for a first-then board or a bilingual captions line, and what the routine is for."
+        },
+        {
+          "title": "A pack purchase or billing question",
+          "body": "Send the email you paid with and the date, and name the pack. Do not send card numbers through the form."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Your routines live in this browser, so most data can be cleared locally. Write in if you need help from the owner."
+        }
+      ]
+    },
+    {
+      "id": "what-the-site-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "Routine Card Studio is not a medical, behavioral or educational service.",
+      "items": [
+        {
+          "title": "Not diagnosis or advice",
+          "body": "The site cannot advise on a child's diagnosis, behavior, therapy or school plan. Those conversations belong with the professionals involved."
+        },
+        {
+          "title": "Not account recovery",
+          "body": "There are no accounts here, so no password can be reset and no routine is stored on a server. The owner cannot restore a routine that was cleared from your browser."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect from a reply",
+      "body": "The owner reads messages in the order they arrive and answers as soon as they can. A message about a print result that looks wrong is read first."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Routine Card Studio",
+    "url": "https://site.example/contact/",
+    "description": "Reach the maker of Routine Card Studio through the message form.",
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Routine Card Studio",
+      "url": "https://site.example/"
+    }
+  }
+}

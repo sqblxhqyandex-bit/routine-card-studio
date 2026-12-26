@@ -1,0 +1,120 @@
+{
+  "title": "Visual Schedule Maker for Home Routines | Routine Card Studio",
+  "description": "Free visual schedule maker for home routines. Rearrange picture steps, print a visual strip, cut-apart cards and a first-then board on US Letter or A4, then keep a copy in your browser.",
+  "h1": "Visual schedule maker",
+  "heroText": "Build a morning routine or a bedtime routine from picture steps, add up to two caption lines under each one, and print a visual strip, matching cut-apart cards and a first-then board. It is free to print, needs no sign-in, and every step stays in your browser.",
+  "ctas": [
+    {
+      "label": "Print my routine",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "working-tool",
+      "title": "What the routine builder produces",
+      "body": "Start from the steps your family actually does, put them in the order they happen, and the builder turns that list into three printable pieces: a visual strip for the wall, cut-apart cards with the same pictures, and a first-then board for a single hard step.",
+      "items": [
+        {
+          "title": "Order your own steps",
+          "body": "Pick the steps that belong in your routine and put them in the order they happen. What you see in the preview is the sheet that prints."
+        }
+      ]
+    },
+    {
+      "id": "sample-output",
+      "title": "What prints",
+      "body": "48 original pictograms cover morning, bedtime and everyday steps. A routine can hold up to 12 of them, and the sheet below the builder is the file a home printer receives.",
+      "items": [
+        {
+          "title": "The first-then board",
+          "body": "Two large frames: what has to happen first on the left, what comes after on the right. Both are steps already in the routine."
+        },
+        {
+          "title": "Bilingual captions on separate lines",
+          "body": "A step with two captions prints them one above the other under the picture, so neither language has to squeeze into a single line."
+        },
+        {
+          "title": "The strip and the cards match",
+          "body": "The visual strip runs the whole routine in order along the wall; the cut-apart cards repeat the same pictures one to a card, so a card pulled off and mislaid can be laid back where it came from."
+        }
+      ]
+    },
+    {
+      "id": "printing",
+      "title": "Print at actual size",
+      "body": "Both sheet sizes are built in: pick US Letter or A4 paper and the cards come out at the size the sheet states. Hold the 50 mm ruler mark against a real ruler before you cut: [Reward Charts 4 Kids](https://www.rewardcharts4kids.com/visual-schedule/) gives the same advice for its printable schedule, print at 100% so its picture cards fit the spaces on its blank schedule (read 2026-12-26).",
+      "items": [
+        {
+          "title": "Ink saver",
+          "body": "Ink saver replaces solid fills with light outlines and hollow shapes, so a full set costs noticeably less ink and still cuts cleanly."
+        },
+        {
+          "title": "If the print is scaled",
+          "body": "If the ruler mark measures short, the printer shrank the page and the card sizes on the sheet no longer match what it says."
+        },
+        {
+          "title": "Sheets fit the printer",
+          "body": "Sheets have no bleed and no trim marks, and every element sits inside the printer margins both sizes allow, so an ordinary home printer is enough."
+        }
+      ]
+    },
+    {
+      "id": "replacement",
+      "title": "When a card goes missing",
+      "body": "Save a routine and this browser keeps its pictures, captions and the printed size of every card. When a card is torn, smeared or left at the wrong door, the routine still has its record to print from.",
+      "items": [
+        {
+          "title": "Saving in this browser",
+          "body": "This browser holds 3 saved routines without signing in, and printing is never charged. [Printable visual schedule packs](/pricing/) are one-time purchases that add themed pictograms and raise that limit."
+        },
+        {
+          "title": "Printing without a saved routine",
+          "body": "If a card goes missing before you save, rebuild its step and print a fresh sheet; use the ruler check to confirm the card came out at the size it should."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can the same tool suit more than one child in the house?",
+      "answer": "Yes. Save one routine per child and print each as its own sheet. For a one-step job like shoes and coat, print the board alone instead of the whole strip."
+    },
+    {
+      "question": "What if my child does not read the captions?",
+      "answer": "The picture is the instruction; the captions are for the adults and for a child learning to read. You can leave a caption blank, or use the second line for a hint such as the room where the step happens."
+    },
+    {
+      "question": "What happens when a saved routine is no longer needed?",
+      "answer": "Open the saved routine and delete it: its steps, pictures and captions are removed from this browser at once. Deleting a routine frees one of the 3 saved slots without signing in."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Routine Card Studio",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web browser",
+    "description": "Free visual schedule maker that prints a routine strip, matching cut-apart cards and a first-then board on US Letter or A4 from picture steps each carrying up to two caption lines.",
+    "url": "https://site.example/",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "Routine strip, matching cut-apart cards and first-then board",
+      "Up to 12 picture steps per routine",
+      "Two caption lines under every picture",
+      "US Letter and A4 at actual size with a 50 mm check mark",
+      "Ink saver printing and exact-size card reprint"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Routine Card Studio",
+      "url": "https://site.example/"
+    }
+  }
+}

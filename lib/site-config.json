@@ -1,0 +1,1263 @@
+{
+  "title": "Visual Schedule Maker – Free Printable Routine Cards",
+  "description": "Arrange morning or bedtime picture cards, add two captions per card, and print a routine strip with matching cut-apart cards on Letter or A4. Free, in your browser.",
+  "brandName": "Routine Card Studio",
+  "domain": "routine-card-studio.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Visual Schedule Maker for Home Routines | Routine Card Studio",
+    "description": "Free visual schedule maker for home routines. Rearrange picture steps, print a visual strip, cut-apart cards and a first-then board on US Letter or A4, then keep a copy in your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Schedule Maker",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:75d93c89982081e5cc792a1bb7f05e4b02be7dc5f533af51c23115c0b60eba35",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Printable Visual Schedule Packs – Pricing | Routine Card Studio",
+    "description": "Two printable visual schedule packs for home routines: Theme Pack $9.99 once, Theme Library $24.99 once. Extra pictograms and routines, no subscription.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "f7ca9015831ec027f6103ad671de09537f839117c7ecce90f123b03f0447233d",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:cfb866d015a5b31585b04f94fbabb5fa340a0ca13cc417d2702bb0f916a33569",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy – How Your Routine Is Stored | Routine Card Studio",
+    "description": "How this visual schedule maker keeps a family's routines in their own browser, what a paid pack keeps, and how to have it removed.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "eb57a0e4381407464faf2d337f85a755866a251f95948ad800deb63b9ead3efe",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:00fa30f196ef182d58937b9c156475f068fdafddc1b34fa3b4e51371dfe04428",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Routine Card Studio — Visual Schedule Maker",
+    "description": "Reach the maker of Routine Card Studio: report a wrong print result, request a missing pictogram, ask about a pack, or ask for your data to be deleted.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact Routine Card Studio — Visual Schedule Maker",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "00ed830decca495b5960ed18b5c6c9c1cc8eb4d116f7ee35bb60e2daff115b39",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:383028aaacc32b590c5b886e13343da035e0e626400c198897cd352b2598bf11",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use | Routine Card Studio",
+    "description": "The terms for using Routine Card Studio: what the free maker does, how your prints may be used, who runs the site, and what it does not promise.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use | Routine Card Studio",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c9622663bb17266dfe3565f40b3e7b254021bd9350d5847a8ac41157890b3f31",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:5b5e543dc64846d7034f947f560a31d648ce4fca3f39236f95e46c8238d2bd74",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy | Routine Card Studio",
+    "description": "Routine Card Studio uses no third-party analytics, advertising or tracking cookies. Routines are saved in your browser's own storage and you can clear them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy | Routine Card Studio",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "29878c2ee9bf0569c347f9609113b51482ad8868db5d7f79d82cb77f70b72024",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4bc54e25da9fecd8005f4774d3bab2927366be03860aea2024b19d4f331dc1a7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund Policy | Routine Card Studio",
+    "description": "Refund policy for Routine Card Studio's one-time routine packs: what is refundable, how to request a refund, and what happens to the themed pictograms afterwards.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy | Routine Card Studio",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ba71136950e214ce369699a8af83bcb5f274528e74a9578eba798951982eb504",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:dfefdbdbb382e3a280725ce48bd63b122024216ab1a4ba6f9a71fca14a0cdf00",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "Schedule Maker",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#0c4038",
+  "surface": "#12544a",
+  "text": "#f3fbf7",
+  "accent": "#ffc93c",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "working-tool",
+    "sample-output",
+    "printing",
+    "replacement",
+    "faq",
+    "closing"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.32,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#0c4038",
+    "surface": "#12544a",
+    "text": "#f3fbf7",
+    "accent": "#ffc93c",
+    "secondary": "#7fd9c4",
+    "gradient": {
+      "angle": 180,
+      "from": "#295038",
+      "to": "#556939"
+    },
+    "font": "'Hanken Grotesk', system-ui, -apple-system, sans-serif",
+    "headingFont": "'Bitter', Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "cards": "",
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.05,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 1,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0.7,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Two captions on one card, printed twice.",
+    "lede": "Order your family's morning or bedtime steps, caption each card in two languages, and print a strip plus matching cut-apart cards."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "工具舞台的开场：仅一行紧凑 H1，下接工具框；无导语、无徽章、无图片",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "左右分栏的工作框：左为步骤文本区、图卡托盘、唯一实色主按钮与折叠的 More options；右为白纸预览（虚线裁切的卡",
+                "source": "working-tool",
+                "capability": "routine-card-sheet",
+                "motion": "结果纸在步骤改变后 240ms 内从下方 8px 轻升淡入，prefers-reduced-motion 下直接显示"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "source": "sample-output",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "三张印件样张卡：先做再做板、双语字幕卡、流程条与剪卡同图；每张以代码绘制的小样张示意",
+                "source": "sample-output"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "省墨、缩放偏差与卡尺寸三行说明，行首是 14px 的刻度小示意",
+                "source": "printing"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "media",
+                "variant": "3:2 横幅照片压进栏宽，图下紧接代码绘制的 50 mm 刻度条",
+                "source": "printing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "source": "replacement",
+                "emphasis": "lead"
+              },
+              {
+                "type": "cards",
+                "variant": "两列短文：本机保存的补印 / 没有保存时如何重建",
+                "source": "replacement"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "faq",
+                "variant": "折叠问答，一次只展开一项，问题用板衬线小标题",
+                "source": "faq"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "actions",
+                "variant": "收尾唯一动作：标记黄主按钮 Print my routine，页内锚点到 #working-tool；旁一行浅色链接去"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "定价开场：一行 h1 与一句说明，价目出现前不放图片与长文",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "两张一次性主题包卡并排：Theme Library 为推荐档，标记黄顶带与唯一实色按钮；每档名称、价格（一次付清）、图卡",
+                  "source": "plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "对照表，推荐档列用淡黄表面色标出，行首为项目名",
+                  "source": "comparison"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "faq",
+                  "variant": "折叠问答：退款、获取方式、是否订阅",
+                  "source": "faq"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "收尾唯一动作：Get the Theme Library（该档结账）；旁一行 /refund/ 链接"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "联系开场：一行 h1 与一句说明",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "form",
+                  "variant": "联系表单：email、主题、留言，发送后就地显示状态行",
+                  "capability": "contact-message",
+                  "children": [
+                    {
+                      "type": "input",
+                      "label": "Your email",
+                      "name": "email",
+                      "placeholder": "you@example.com",
+                      "required": true,
+                      "inputType": "email"
+                    },
+                    {
+                      "type": "select",
+                      "label": "What is this about",
+                      "name": "topic",
+                      "required": true,
+                      "options": [
+                        "A print came out wrong",
+                        "A missing pictogram",
+                        "A pack or a purchase",
+                        "Delete my data"
+                      ]
+                    },
+                    {
+                      "type": "textarea",
+                      "label": "Your message",
+                      "name": "message",
+                      "placeholder": "Tell us what happened, and which browser you printed from.",
+                      "required": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-to-write-about",
+                  "emphasis": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-the-site-cannot-help-with"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-to-expect"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "法律页标题带：h1 与一句说明，无图"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-stays-on-your-device"
+                },
+                {
+                  "type": "prose",
+                  "source": "what-the-site-keeps"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "法律页标题带：h1 与一句说明，无图"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-the-service-is"
+                },
+                {
+                  "type": "prose",
+                  "source": "your-use-of-prints"
+                },
+                {
+                  "type": "prose",
+                  "source": "independent-site"
+                },
+                {
+                  "type": "prose",
+                  "source": "limits-and-liability"
+                },
+                {
+                  "type": "prose",
+                  "source": "changes-and-law"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "法律页标题带：h1 与一句说明，无图"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-is-stored"
+                },
+                {
+                  "type": "prose",
+                  "source": "what-is-not-used"
+                },
+                {
+                  "type": "prose",
+                  "source": "clearing-storage"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "法律页标题带：h1 与一句说明，无图"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-is-refundable"
+                },
+                {
+                  "type": "prose",
+                  "source": "how-to-request"
+                },
+                {
+                  "type": "prose",
+                  "source": "after-a-refund"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "contact-message",
+    "title": "联系留言",
+    "summary": "访客在联系页写一封短信，页面整理空白与折行后交给站点的联系处理器，并就地显示已发送或失败的状态行。",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "trim",
+        "collapse-whitespace"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "留言只交给本站的联系处理器，不进入浏览器存储，也不用于分析。",
+    "inputs": [
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Your email",
+        "required": true
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Sent status line"
+      }
+    ],
+    "states": {
+      "idle": "表单空着，按钮未就绪",
+      "working": "按钮显示 Sending… 并禁用",
+      "success": "状态行显示消息已发送",
+      "error": "状态行说明失败并保留已写内容",
+      "empty": "必填项为空时就近提示"
+    },
+    "validation": [
+      {
+        "id": "email",
+        "rule": "包含 @ 与域名",
+        "message": "Enter an email address we can reply to."
+      },
+      {
+        "id": "message",
+        "rule": "去空白后至少 10 个字符",
+        "message": "Tell us a little more so we can help."
+      }
+    ],
+    "limits": {
+      "notes": "留言正文上限 4000 字符；附件不接收"
+    },
+    "telemetry": [
+      "contact-sent"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "routine-card-sheet",
+    "title": "Routine card print sheet",
+    "jtbd": "Turns ordered picture steps with up to two typed captions each into Letter/A4 print sheets: a routine strip, matching cut-apart cards and a first-then board, scaled to a printed 50 mm ruler; reprints one saved card at its stored mm size.",
+    "inputs": [
+      {
+        "id": "steps",
+        "kind": "text",
+        "label": "Routine steps",
+        "placeholder": "brush | Brush teeth | Cepillarse los dientes",
+        "required": true,
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "2 to 12 lines; the first token names one of the 48 built-in pictograms, otherwise the line prints as a text-only card",
+          "content": "one step per line as pictogram | caption | second caption"
+        }
+      },
+      {
+        "id": "paper",
+        "kind": "select",
+        "label": "Paper",
+        "required": true,
+        "options": [
+          {
+            "value": "Letter",
+            "label": "Letter (8.5 × 11 in)"
+          },
+          {
+            "value": "A4",
+            "label": "A4 (210 × 297 mm)"
+          }
+        ]
+      },
+      {
+        "id": "card-size-mm",
+        "kind": "number",
+        "label": "Card size (mm)",
+        "required": true
+      },
+      {
+        "id": "ink-saver",
+        "kind": "select",
+        "label": "Ink saver",
+        "required": true,
+        "options": [
+          {
+            "value": "off",
+            "label": "Off"
+          },
+          {
+            "value": "on",
+            "label": "On"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Print sheet summary and live sheet preview",
+      "description": "A text readout [data-tool-output] beside the sheet preview, one fact per line: 'Paper: Letter (8.5 × 11 in)' or 'Paper: A4 (210 × 297 mm)'; 'Cards: n at mm mm'; 'Strip: n steps'; 'Ink saver: on' or 'I"
+    },
+    "acceptance": [
+      {
+        "id": "morning-letter-60",
+        "given": {
+          "steps": "brush | Brush teeth | Cepillarse los dientes\nwash-hands | Wash hands | Lavarse las manos",
+          "paper": "Letter",
+          "card-size-mm": "60",
+          "ink-saver": "off"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Paper: Letter (8.5 × 11 in)"
+          },
+          {
+            "kind": "contains",
+            "value": "Cards: 2 at 60 mm"
+          },
+          {
+            "kind": "contains",
+            "value": "Step 1: Brush teeth / Cepillarse los dientes"
+          },
+          {
+            "kind": "contains",
+            "value": "Step 2: Wash hands / Lavarse las manos"
+          },
+          {
+            "kind": "contains",
+            "value": "First-then: Brush teeth → Wash hands"
+          },
+          {
+            "kind": "contains",
+            "value": "Ruler check: 50 mm"
+          }
+        ]
+      },
+      {
+        "id": "bedtime-a4-80",
+        "given": {
+          "steps": "bath | Take a bath | Bañarse\npyjamas | Pyjamas",
+          "paper": "A4",
+          "card-size-mm": "80",
+          "ink-saver": "off"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Paper: A4 (210 × 297 mm)"
+          },
+          {
+            "kind": "contains",
+            "value": "Cards: 2 at 80 mm"
+          },
+          {
+            "kind": "contains",
+            "value": "Step 1: Take a bath / Bañarse"
+          },
+          {
+            "kind": "contains",
+            "value": "Step 2: Pyjamas"
+          },
+          {
+            "kind": "contains",
+            "value": "First-then: Take a bath → Pyjamas"
+          },
+          {
+            "kind": "contains",
+            "value": "Ruler check: 50 mm"
+          }
+        ]
+      },
+      {
+        "id": "ink-saver-50",
+        "given": {
+          "steps": "teeth | Brush teeth\ntoys | Put toys away | Guardar juguetes",
+          "paper": "Letter",
+          "card-size-mm": "50",
+          "ink-saver": "on"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Ink saver: on"
+          },
+          {
+            "kind": "contains",
+            "value": "Cards: 2 at 50 mm"
+          },
+          {
+            "kind": "contains",
+            "value": "Step 2: Put toys away / Guardar juguetes"
+          },
+          {
+            "kind": "contains",
+            "value": "First-then: Brush teeth → Put toys away"
+          },
+          {
+            "kind": "contains",
+            "value": "Ruler check: 50 mm"
+          }
+        ]
+      },
+      {
+        "id": "card-size-out-of-range",
+        "given": {
+          "steps": "teeth | Brush teeth",
+          "paper": "Letter",
+          "card-size-mm": "10",
+          "ink-saver": "off"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Card size must be between 20 and 200 mm"
+          }
+        ],
+        "expectedState": "error"
+      },
+      {
+        "id": "save-and-reprint-one-card",
+        "given": {
+          "steps": "bath | Take a bath | Bañarse\npyjamas | Pyjamas\nbrush | Brush teeth",
+          "paper": "A4",
+          "card-size-mm": "80",
+          "ink-saver": "off"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "[data-save-card]",
+            "nth": [
+              1
+            ]
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-saved-cards]",
+            "contains": "Pyjamas at 80 mm"
+          },
+          {
+            "do": "click",
+            "target": "[data-reprint-card]",
+            "nth": [
+              0
+            ]
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Reprint: Pyjamas at 80 mm on A4"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The routine, the captions and the saved cards stay in this browser (localStorage); nothing is uploaded and no server or paid API is called."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turns ordered picture steps with up to two typed captions each into Letter/A4 print sheets: a routine strip, matching cut-apart cards and a first-then board, scaled to a printed 50 mm ruler; reprints one saved card at its stored mm size."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "80b70f1a1a297e33d4537a78214fe46e5d4f90705a78aa15d5b77d8465d78ee5",
+  "assetPlan": [
+  {
+    "path": "/images/printing-sheet.png",
+    "subject": "A home printer feeding a fresh sheet on a kitchen counter, no brand marks or lettering visible",
+    "purpose": "",
+    "alt": "A home printer on a kitchen counter feeding a plain white sheet.",
+    "source": "https://images.pexels.com/photos/7014415/pexels-photo-7014415.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photos-placed-on-printer-near-table-with-cup-of-coffee-7014415/",
+    "license": "pexels-license",
+    "attribution": "George Milton via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "printing",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "",
+    "shape": "",
+    "caption": "What comes out is a plain sheet: the strip, the cards and the ruler mark all print on the same page."
+  },
+  {
+    "path": "/images/entities/theme-pack.svg",
+    "subject": "Theme Pack",
+    "purpose": "",
+    "alt": "Theme Pack",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "theme-pack",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/theme-library.svg",
+    "subject": "Theme Library",
+    "purpose": "",
+    "alt": "Theme Library",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "theme-library",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#0C4038;--surface:#12544A;--surface-alt:#17685C;--text:#F3FBF7;--text-muted:#B7D6CC;--accent:#FFC93C;--on-accent:#12332D;--secondary:#7FD9C4;--line:rgba(243,251,247,.16);--radius:20px;--radius-sm:12px;--field-border:#4FA894;--sheet:#FFFFFF;--sheet-ink:#16332F;--sheet-muted:#56736D;--cut:#B9CFC9;--heading:'Bitter',Georgia,serif;--body:'Hanken Grotesk',system-ui,sans-serif}\nhtml{background:var(--background);color-scheme:dark}\nbody{background:var(--background);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55}\nh1,h2,h3{font-family:var(--heading);font-weight:700;letter-spacing:-0.01em;text-wrap:balance;margin:0}\np{text-wrap:pretty;margin:0}\na{color:var(--secondary)}\n.ss-header{background:var(--background)}\n.ss-brand{display:flex;align-items:center;gap:10px;color:var(--text);font-family:var(--heading);font-weight:700;font-size:18px;text-decoration:none}\n.ss-nav a{color:var(--text);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px}\n.ss-nav a:hover{background:var(--surface);color:var(--sheet)}\n.ss-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.ss-hero-head h1{font-size:clamp(30px,3.4vw,44px)}\n.ss-tool{background:var(--surface);border-radius:var(--radius);padding:22px}\n.ss-tool textarea,.ss-tool select,.ss-tool input[type=number]{background:#0B3A33;color:var(--text);border:2px solid var(--field-border);border-radius:var(--radius-sm);font-family:var(--body);font-size:16px;line-height:1.55;padding:12px 14px}\n.ss-tool textarea:hover,.ss-tool select:hover,.ss-tool input[type=number]:hover{border-color:var(--secondary)}\n.ss-tool textarea:focus-visible,.ss-tool select:focus-visible,.ss-tool input[type=number]:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-color:var(--accent)}\n.ss-tool select{appearance:none;padding-right:36px}\n.ss-tool input:disabled,.ss-tool select:disabled{opacity:.55;cursor:not-allowed}\n.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:999px;font-family:var(--body);font-weight:700;font-size:17px;padding:14px 22px;cursor:pointer;transition:transform .12s ease,background-color .15s ease}\n.ss-primary:hover{background:#FFD75E}\n.ss-primary:active{background:#E9B424;transform:translateY(1px)}\n.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:3px}\n.ss-primary:disabled,.ss-primary[aria-disabled=true]{background:var(--accent);color:var(--on-accent);opacity:.55;cursor:not-allowed;transform:none}\n.ss-tool-more summary{color:var(--text);font-weight:600;cursor:pointer;padding:10px 2px}\n.ss-tool-more summary:hover{color:var(--accent)}\n.ss-tool-more summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.tile{width:52px;height:52px;border:0;border-radius:14px;background:var(--surface-alt);color:var(--text);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}\n.tile:hover{background:#1F7C6D;color:var(--accent)}\n.tile:active{background:#0F4A41}\n.tile:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.tile svg{width:26px;height:26px}\n.sheet{background:var(--sheet);color:var(--sheet-ink);border-radius:10px;padding:16px 16px 12px;max-inline-size:360px}\n.sheet .strip{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}\n.sheet .card{flex:1 1 30%;min-width:88px;background:#EEF4F2;border:1.5px dashed var(--cut);border-radius:8px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}\n.sheet .card svg{width:34px;height:34px}\n.sheet .cap1{font-size:13px;font-weight:700;line-height:1.2}\n.sheet .cap2{font-size:13px;font-weight:400;line-height:1.2;color:var(--sheet-muted)}\n.sheet .ruler svg{display:block;width:100%;height:16px}\n.hint{color:var(--text-muted);font-size:14px}\n.state-error{display:none;color:#FFCDBE;font-size:15px;font-weight:600}\nhtml[data-state=error] .state-error{display:block}\n.state-printing{display:none;color:var(--text-muted);font-size:15px}\nhtml[data-state=printing] .state-printing{display:block}\nhtml[data-state=printing] .ss-primary{opacity:.7;cursor:progress}\n.ss-card{background:var(--surface);border-radius:var(--radius);padding:20px}\nfigure.ss-figure img{display:block;width:100%;height:auto;border-radius:var(--radius)}\n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}\n@media (max-width:900px){.sheet{max-inline-size:none}.tile{width:48px;height:48px}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-message",
+    "routine-card-sheet"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap"],
+  "ogImage": "/images/printing-sheet.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Making routines",
+    "links": [
+      {
+        "label": "Schedule Maker",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Routine Card Studio is an independent site run by its owner and is not affiliated with any other schedule maker or brand. Routines you build stay in this browser; theme packs are one-time purchases, not subscriptions."
+}

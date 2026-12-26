@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY,user_email TEXT NOT NULL,token_hash TEXT NOT NULL,expire_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_sessions_expire ON sessions(expire_at);
+CREATE TABLE IF NOT EXISTS orders(id TEXT PRIMARY KEY,session_id TEXT,plan TEXT NOT NULL,amount_cents INTEGER NOT NULL,status TEXT NOT NULL,provider_ref TEXT,created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_orders_created ON orders(created_at);
+CREATE TABLE IF NOT EXISTS entitlements(id TEXT PRIMARY KEY,session_id TEXT,user_email TEXT NOT NULL,plan TEXT NOT NULL,theme_sets TEXT NOT NULL,saved_routine_limit INTEGER NOT NULL,granted_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_ent_email ON entitlements(user_email);
+CREATE TABLE IF NOT EXISTS shipsite_contact_messages(id TEXT PRIMARY KEY,email TEXT NOT NULL,topic TEXT NOT NULL,message TEXT NOT NULL,source_ip_hash TEXT,created_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS rate_events(key TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS idx_rate_key ON rate_events(key, at);
+CREATE TABLE IF NOT EXISTS shipsite_events(id TEXT PRIMARY KEY, name TEXT NOT NULL, path TEXT NOT NULL, props TEXT NOT NULL, created_at INTEGER NOT NULL);

@@ -1,0 +1,70 @@
+{
+  "title": "Privacy – How Your Routine Is Stored | Routine Card Studio",
+  "description": "How this visual schedule maker keeps a family's routines in their own browser, what a paid pack keeps, and how to have it removed.",
+  "h1": "Privacy: how your routine is stored",
+  "heroText": "The builder runs in your browser, so a routine you make is not uploaded anywhere. Free routines are not stored on a server; a paid pack keeps only your purchase email, and the hosted checkout keeps the payment details.",
+  "ctas": [
+    {
+      "label": "Ask to delete my purchase email",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-stays-on-your-device",
+      "title": "What stays on your device",
+      "body": "The steps, pictures, captions and saved routines you make in the builder are kept in this browser's own storage. No account is created, no photo is uploaded, and nothing you type is sent to this site's server.",
+      "items": [
+        {
+          "title": "Saved routines",
+          "body": "A routine you save stays in this browser with its pictures, captions and printed sizes until you delete it or clear the browser's data. Nothing else on this site can read it."
+        },
+        {
+          "title": "No tracking cookies",
+          "body": "The site sets no advertising or analytics cookie. Page views are counted in aggregate, with no cookie and no stored IP address."
+        }
+      ]
+    },
+    {
+      "id": "what-the-site-keeps",
+      "title": "What the site keeps",
+      "body": "A paid pictogram pack is the only thing that reaches the site: the hosted checkout records the purchase, and the purchase email is kept so the pack can be unlocked again and refund requests can be answered.",
+      "items": [
+        {
+          "title": "Purchase email",
+          "body": "Held while the account stays open, then deleted on request. Card and wallet payment details are never seen by this site; the hosted payment provider holds them."
+        },
+        {
+          "title": "Asking for deletion",
+          "body": "Write through the form on [the contact page](/contact/) and ask for the purchase email to be deleted; include the purchase email so it can be found. Each message goes to this site's owner, not a third party."
+        },
+        {
+          "title": "Your rights",
+          "body": "You may ask what is held about your purchase email, have it corrected, or have it deleted, and every request is answered through the same form."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy: how your routine is stored",
+    "description": "How Routine Card Studio keeps a family's visual schedule routines in the visitor's own browser and what a paid pack keeps.",
+    "url": "https://site.example/privacy/",
+    "inLanguage": "en-US",
+    "author": {
+      "@type": "Organization",
+      "name": "Routine Card Studio"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Routine Card Studio"
+    }
+  }
+}

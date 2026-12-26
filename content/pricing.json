@@ -1,0 +1,129 @@
+{
+  "title": "Printable Visual Schedule Packs – Pricing | Routine Card Studio",
+  "description": "Two printable visual schedule packs for home routines: Theme Pack $9.99 once, Theme Library $24.99 once. Extra pictograms and routines, no subscription.",
+  "h1": "Printable visual schedule packs and pricing",
+  "heroText": "The routine card maker is free. These two printable packs add themed pictograms, ready-made routines and saved routine slots, paid once, with no subscription.",
+  "ctas": [
+    {
+      "label": "Get the Theme Library",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "theme_library",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Two packs, paid once",
+      "body": "Each pack is a single payment and adds pictograms to the same print sheets the free maker produces.",
+      "items": [
+        {
+          "title": "Theme Pack — $9.99 once",
+          "body": "For one household printing a single theme. Includes 40 themed pictograms, 2 ready-made routines and 15 saved routines. Your cut-apart cards and first-then board print from the same library."
+        },
+        {
+          "title": "Theme Library — $24.99 once",
+          "body": "For a household running several routines at once. Includes 120 themed pictograms, 6 ready-made routines and 40 saved routines. Covers themed strips for a morning routine and a bedtime routine."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the packs",
+      "body": "Both packs use the same print sheets and the same 50 mm scale. Only the counts below differ.",
+      "table": {
+        "caption": "What each pack includes",
+        "columns": [
+          "Pack",
+          "Themed pictograms",
+          "Ready-made routines",
+          "Saved routines"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Theme Pack",
+              "40",
+              "2",
+              "15"
+            ],
+            "status": "working",
+            "recordKey": "theme-pack",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Theme Library",
+              "120",
+              "6",
+              "40"
+            ],
+            "status": "working",
+            "recordKey": "theme-library",
+            "observedAt": "2026-12-26",
+            "sourceUrl": "https://site.example/pricing/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Answers to the billing questions buyers ask before paying a pack are below."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I pay for a pack?",
+      "answer": "Checkout runs through Stripe in US dollars and takes a card payment. It is a single charge, not a recurring subscription, so nothing is billed again in a later month."
+    },
+    {
+      "question": "Do the packs expire or renew?",
+      "answer": "No. A pack is a one-time purchase with no renewal and no expiration. The pictograms and routines it adds stay available in this browser once the payment clears, and nothing is charged again."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Yes. See the full [refund policy](/refund/) for the conditions and how to request one. Refunds go back to the card used at checkout, and the pack's pictograms are removed from the browser afterwards."
+    },
+    {
+      "question": "Is the free maker still free after I buy?",
+      "answer": "Yes. The free visual schedule maker on the home page keeps working without a purchase; the packs only add themed pictograms, ready-made routines and saved routine slots. Your saved routines also live only in this browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Printable visual schedule packs and pricing",
+    "url": "https://site.example/pricing/",
+    "description": "Printable visual schedule packs for home routines: Theme Pack $9.99 once, Theme Library $24.99 once.",
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Routine Card Studio",
+      "url": "https://site.example/"
+    },
+    "breadcrumb": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@context": "https://schema.org",
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Routine Card Studio",
+          "item": "https://site.example/"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pricing",
+          "item": "https://site.example/pricing/"
+        }
+      ]
+    }
+  }
+}

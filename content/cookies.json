@@ -1,0 +1,77 @@
+{
+  "title": "Cookie Policy | Routine Card Studio",
+  "description": "Routine Card Studio uses no third-party analytics, advertising or tracking cookies. Routines are saved in your browser's own storage and you can clear them.",
+  "h1": "Cookies and browser storage at Routine Card Studio",
+  "heroText": "Routine Card Studio does not set advertising or analytics cookies. The only thing kept on your device is the routine you build, saved in your browser's own storage so it is there when you return.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-stored",
+      "title": "What is stored on your device",
+      "body": "Storage is limited to the routines and pictogram choices you make in the maker.",
+      "items": [
+        {
+          "title": "Your routines",
+          "body": "Steps, captions and pictogram choices are saved as a local record so you can reprint a lost card at its stored size."
+        },
+        {
+          "title": "Pack status",
+          "body": "If you buy a pack, a small record of that purchase is kept locally so the themed pictograms stay unlocked in this browser."
+        },
+        {
+          "title": "Nothing else",
+          "body": "No profile, no child details and no photos are stored, because the maker never asks for them."
+        }
+      ]
+    },
+    {
+      "id": "what-is-not-used",
+      "title": "What is not used",
+      "body": "There is no third-party tracking on this site.",
+      "items": [
+        {
+          "title": "No analytics or ads",
+          "body": "No analytics script, advertising pixel or social widget runs here, so nothing tracks you across other sites."
+        },
+        {
+          "title": "No server copy",
+          "body": "Routines are not uploaded, so there is no server-side copy for anyone to read or share."
+        }
+      ]
+    },
+    {
+      "id": "clearing-storage",
+      "title": "How to clear it",
+      "body": "You can remove everything this site keeps at any time.",
+      "items": [
+        {
+          "title": "Clear in the browser",
+          "body": "Clearing site data for this domain in your browser deletes saved routines and any pack record on this device."
+        },
+        {
+          "title": "Effect",
+          "body": "Once cleared, a saved routine and any local pack record are gone; a lost routine cannot be restored by the owner."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies and browser storage at Routine Card Studio",
+    "url": "https://site.example/cookies/",
+    "description": "How Routine Card Studio uses cookies and local storage.",
+    "isPartOf": {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Routine Card Studio",
+      "url": "https://site.example/"
+    }
+  }
+}
