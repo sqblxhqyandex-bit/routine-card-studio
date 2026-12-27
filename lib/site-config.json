@@ -219,6 +219,17 @@
       "navLabel": "Bilingual printable",
       "lastModified": "2026-12-26",
       "canonical": "/bilingual-routine-example/"
+    },
+    {
+      "path": "/visual-schedule-maker-privacy/",
+      "contentKey": "visual-schedule-maker-privacy",
+      "role": "guide",
+      "title": "Visual Schedule Maker Privacy: What Stays on Your Device",
+      "description": "What the visual schedule maker keeps in your browser, what a paid pictogram pack records, and how to delete saved routines before or after printing.",
+      "index": true,
+      "navLabel": "Privacy guide",
+      "lastModified": "2026-12-27",
+      "canonical": "/visual-schedule-maker-privacy/"
     }
   ],
   "nav": [
@@ -1268,6 +1279,10 @@
     {
       "title": "Help",
       "links": [
+        {
+          "label": "Privacy guide",
+          "href": "/visual-schedule-maker-privacy/"
+        },
         {
           "label": "Contact",
           "href": "/contact/"

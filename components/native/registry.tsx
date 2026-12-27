@@ -10,6 +10,7 @@ import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./PrivacyPage";
+import { VisualScheduleMakerPrivacyPage } from "./VisualScheduleMakerPrivacyPage";
 import { RefundPage } from "./RefundPage";
 import { TermsPage } from "./TermsPage";
 
@@ -30,6 +31,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
+  "/visual-schedule-maker-privacy/": VisualScheduleMakerPrivacyPage,
   "/refund/": RefundPage,
   "/terms/": TermsPage,
 };

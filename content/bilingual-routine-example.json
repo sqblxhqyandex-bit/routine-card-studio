@@ -18,7 +18,7 @@
     {
       "id": "edit-captions",
       "title": "Retype either caption line",
-      "body": "Both lines are editable text on every step. A family can change the Spanish wording, swap a step for another pictogram, or reorder the routine, and the sheet re-renders as the routine changes, so the strip, cards and board stay in step with each other. The routine is kept in this browser only; clearing this browser's site data removes it and there is no account to recover it from."
+      "body": "Both lines are editable text on every step. A family can change the Spanish wording, swap a step for another pictogram, or reorder the routine, and the sheet re-renders as the routine changes, so the strip, cards and board stay in step with each other. The routine is kept in this browser only; clearing this browser's site data removes it and there is no account to recover it from. The [visual schedule maker privacy guide](/visual-schedule-maker-privacy/) explains what stays in the browser and what is never stored."
     },
     {
       "id": "size-check",

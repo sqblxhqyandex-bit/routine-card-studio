@@ -97,6 +97,7 @@ const primary = {
   faqHeadingBilingual: "Questions about the bilingual schedule",
   bilingualPrintable: "Bilingual visual schedule printable",
   relatedLabel: "Related pages",
+  guideTocLabel: "On this page",
   pricingSalesPaused: "Checkout is not connected yet. The free schedule maker works now.",
   // misc
   backToTool: "Back to the schedule maker",

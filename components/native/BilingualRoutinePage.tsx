@@ -37,6 +37,8 @@ export function BilingualRoutinePage({ content }: Props) {
   const t = uiStringsFor(config.language || "en");
   const nav = Array.isArray(config.nav) ? (config.nav as Array<{ label?: string; href?: string }>) : [];
   const pricing = nav.find((n) => n.href === "/pricing/");
+  const guideRoute = (config.routes ?? []).find((r) => r.path === "/visual-schedule-maker-privacy/");
+  const privacyLabel = guideRoute?.navLabel ?? nav.find((n) => n.href === "/visual-schedule-maker-privacy/")?.label;
   return (
     <>
       <SiteHeader config={config} />
@@ -58,7 +60,7 @@ export function BilingualRoutinePage({ content }: Props) {
             </section>
           ) : null}
         </div>
-        <nav className="wrap bilingual-related" aria-label={t.relatedLabel}>
+        <div className="wrap bilingual-related">
           <p>
             <Link href="/#working-tool">{t.openTool}</Link>
             {pricing?.label ? (
@@ -67,8 +69,10 @@ export function BilingualRoutinePage({ content }: Props) {
                 <Link href="/pricing/">{pricing.label}</Link>
               </>
             ) : null}
+            {" · "}
+            <Link href="/visual-schedule-maker-privacy/">{privacyLabel ?? "Privacy guide"}</Link>
           </p>
-        </nav>
+        </div>
       </main>
       <SiteFooter />
     </>

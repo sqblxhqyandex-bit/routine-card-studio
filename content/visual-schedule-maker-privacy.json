@@ -1,0 +1,147 @@
+{
+  "title": "Visual Schedule Maker Privacy: What Stays on Your Device",
+  "description": "What the visual schedule maker keeps in your browser, what a paid pictogram pack records, and how to delete saved routines before or after printing.",
+  "h1": "Visual schedule maker privacy: what stays in your browser",
+  "heroText": "The steps, pictures and captions you arrange stay in this browser, not on a server. Here is what a saved routine holds, what a paid pictogram pack leaves behind, and how to clear saved routines before or after printing.",
+  "ctas": [
+    {
+      "label": "Open the visual schedule maker",
+      "href": "/#working-tool",
+      "primary": true
+    },
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-stays-in-your-browser",
+      "title": "What stays in this browser",
+      "body": "There is no account and no upload. The steps, pictures and captions you arrange are kept in the browser you typed them in, not on a server, so nothing is synced to another device or a second browser. There is no sign-in step and no profile to manage; the maker runs in the page and the browser holds the record. The maker does not ask you to create a username or password.",
+      "items": [
+        {
+          "title": "What the maker keeps in the browser",
+          "body": "The steps you type, the pictures you choose and the captions you write, together with the routines you save from them."
+        },
+        {
+          "title": "Where it lives",
+          "body": "In the browser you used. There is no account holding a copy and no server copy to fetch when you open the maker somewhere else."
+        },
+        {
+          "title": "What that means in practice",
+          "body": "A routine built in one browser does not appear in another browser or on another device. Use the same browser where you built it, or work from the printed sheet. Because the routine lives in the browser profile, anyone who uses that same profile can open the maker and see the saved routines; clearing the profile's site data removes them."
+        },
+        {
+          "title": "Why this matters for a routine",
+          "body": "A routine you build tonight is ready in the same browser tomorrow. It is not waiting on a sync that may not happen, and there is no account to sign back into."
+        },
+        {
+          "title": "If you switch devices",
+          "body": "The maker does not carry the routine across. Rebuild it on the new browser or use the printed sheet until you can."
+        }
+      ]
+    },
+    {
+      "id": "page-views",
+      "title": "How page views are counted",
+      "body": "Page views are counted in aggregate. The [cookie notice](/cookies/) and [privacy policy](/privacy/) give the site's own wording for that count.",
+      "items": [
+        {
+          "title": "What aggregate counting means here",
+          "body": "The count is a page-view total, not a record of the steps, pictures or captions in your routine."
+        },
+        {
+          "title": "What the maker adds",
+          "body": "Nothing about your routine is added to that count; the routine stays in the browser."
+        },
+        {
+          "title": "What is not counted",
+          "body": "The count does not include a routine's steps or pictures, because those never leave the browser."
+        },
+        {
+          "title": "Where to check the wording",
+          "body": "The two linked pages are the place to check the precise wording of the site's page-view count. This page leaves the precise details to those two pages."
+        }
+      ]
+    },
+    {
+      "id": "paid-packs",
+      "title": "What a paid pictogram pack leaves behind",
+      "body": "A paid pictogram pack is a one-time purchase that adds pictograms to the maker. It does not create an account or change where routines are stored.",
+      "items": [
+        {
+          "title": "What a purchase leaves on record",
+          "body": "The purchase email is kept so the pack can be unlocked again."
+        },
+        {
+          "title": "How to delete that record",
+          "body": "Ask through the [contact form](/contact/). The purchase email record is deleted on request."
+        },
+        {
+          "title": "What it does not leave behind",
+          "body": "No routine content is part of that record; your saved routines still live only in this browser."
+        },
+        {
+          "title": "Where the pack lives",
+          "body": "Once unlocked, the pack's pictograms are available in the same browser; the purchase email is what lets you unlock it again."
+        }
+      ]
+    },
+    {
+      "id": "clearing-site-data",
+      "title": "Clearing this browser's site data",
+      "body": "Clearing this browser's site data removes your saved routines. The free maker keeps 3 saved slots, and deleting one routine frees one of those slots. If you are starting fresh, clear site data before you build so old routines do not use those slots.",
+      "items": [
+        {
+          "title": "What a saved routine holds",
+          "body": "Its pictures, captions and the printed size of every card."
+        },
+        {
+          "title": "Clearing site data",
+          "body": "Removes saved routines and everything they hold from this browser. There is no server copy to restore afterwards."
+        },
+        {
+          "title": "Deleting one routine",
+          "body": "Frees one of the 3 saved slots and leaves the other saved routines in place."
+        },
+        {
+          "title": "What clearing does not do",
+          "body": "It does not change the printed sheet you already have."
+        },
+        {
+          "title": "Before you clear",
+          "body": "Clearing site data is a browser action, so the exact menu name depends on your browser, but the result is the same: saved routines are gone from the maker in that browser."
+        }
+      ]
+    },
+    {
+      "id": "free-prints-worked-example",
+      "title": "What prints free, with a worked example",
+      "body": "The same maker prints a visual strip, cut-apart cards and a first-then board on US Letter or A4, with the ink saver option, free and without signing in. A paper copy is what survives a browser clean-up. Printing is the step that turns the browser copy into something that outlasts a clean-up.",
+      "items": [
+        {
+          "title": "Input",
+          "body": "Build a morning routine: add the steps, choose a pictogram for each step and type the caption. Set the printed size of each card before you print. For a full bilingual walkthrough, see [the bilingual routine example](/bilingual-routine-example/)."
+        },
+        {
+          "title": "Check the output",
+          "body": "Save the routine, then print the sheet. Check that the visual strip, cut-apart cards and first-then board show the same steps and that each card prints at the size you set. The ink saver option is for using less ink on the same sheet."
+        },
+        {
+          "title": "Fix a likely mistake",
+          "body": "If the maker says the saved slots are full, delete a routine you no longer need. One deletion frees one slot, so do that before building the next routine."
+        },
+        {
+          "title": "What the example shows",
+          "body": "The example uses a morning routine, but the storage and printing behavior is the same for a first-then board or any other routine."
+        }
+      ]
+    },
+    {
+      "id": "why-it-works-this-way",
+      "title": "Why it works this way",
+      "body": "Editing, saving and printing stay in the browser, which is what lets the maker stay free and account-free. A free, account-free maker is possible because there is no account layer to run or sync. The formal policy is on the [privacy policy](/privacy/) page, and deletion requests go through the [contact form](/contact/). Before you clear browser data, print or reprint the sheet if the routine is still in use. That one habit keeps a paper routine usable after a browser clean-up."
+    }
+  ]
+}
