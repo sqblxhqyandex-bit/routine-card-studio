@@ -28,6 +28,7 @@
   --body: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --gap: 24px;
   --section-gap: 64px;
+  --frame-pad: 24px;
   --content: 1200px;
 }
 
@@ -542,7 +543,7 @@ p {
 .tool-frame {
   background: var(--surface);
   border-radius: var(--radius);
-  padding: 24px;
+  padding: var(--frame-pad);
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: 24px;
@@ -1131,9 +1132,12 @@ input.tool-input:focus-visible {
 /* ---------- Responsive ---------- */
 
 @media (max-width: 980px) {
+  :root {
+    --frame-pad: 18px;
+  }
   .tool-frame {
     grid-template-columns: 1fr;
-    padding: 18px;
+    padding: var(--frame-pad);
     gap: 18px;
   }
   .contact-grid {
@@ -1271,6 +1275,12 @@ input.tool-input:focus-visible {
   padding-top: var(--section-gap);
   margin-top: 0;
   scroll-margin-top: 88px;
+}
+/* A tool frame that opens a section carries its own top padding: take that
+   much back from the section so its first content sits on the same
+   --section-gap rhythm as every other section. */
+.page-section:has(> .rc-tool:first-child) {
+  padding-top: calc(var(--section-gap) - var(--frame-pad));
 }
 .page-section h2 {
   font-family: var(--heading);
